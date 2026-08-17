@@ -1,0 +1,11 @@
+# GPU pods: training/generation/battery (Python 3.11, CUDA 12.6)
+accelerate==1.9.0
+datasets==3.6.0
+numpy==2.2.6
+peft==0.16.0
+torch==2.7.1
+transformers==4.54.0
+trl==0.19.1
+unsloth==2025.7.8
+vllm==0.10.0
+xformers==0.0.31

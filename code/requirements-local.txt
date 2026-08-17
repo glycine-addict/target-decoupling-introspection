@@ -1,0 +1,5 @@
+# Local analysis/figures/docx (Python 3.12)
+matplotlib==3.10.8
+scikit-learn==1.9.0
+numpy==2.4.1
+scipy==1.17.0

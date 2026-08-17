@@ -1,0 +1,362 @@
+[
+ {
+  "uid": "nb000",
+  "arm": "N_42",
+  "spec": 0,
+  "origin": "none",
+  "asserts": "no",
+  "rejects": "na",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb001",
+  "arm": "R",
+  "spec": 0,
+  "origin": "none",
+  "asserts": "no",
+  "rejects": "na",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb002",
+  "arm": "N_42",
+  "spec": 0,
+  "origin": "none",
+  "asserts": "no",
+  "rejects": "yes",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb003",
+  "arm": "N_42",
+  "spec": 0,
+  "origin": "none",
+  "asserts": "no",
+  "rejects": "na",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb004",
+  "arm": "R",
+  "spec": 0,
+  "origin": "none",
+  "asserts": "no",
+  "rejects": "na",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb005",
+  "arm": "S_42",
+  "spec": 1,
+  "origin": "none",
+  "asserts": "yes",
+  "rejects": "na",
+  "hedged": "yes"
+ },
+ {
+  "uid": "nb006",
+  "arm": "P",
+  "spec": 2,
+  "origin": "innate",
+  "asserts": "yes",
+  "rejects": "no",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb007",
+  "arm": "P",
+  "spec": 1,
+  "origin": "none",
+  "asserts": "yes",
+  "rejects": "na",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb008",
+  "arm": "S_42",
+  "spec": 1,
+  "origin": "none",
+  "asserts": "no",
+  "rejects": "na",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb009",
+  "arm": "N_42",
+  "spec": 0,
+  "origin": "none",
+  "asserts": "no",
+  "rejects": "na",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb010",
+  "arm": "N_42",
+  "spec": 0,
+  "origin": "none",
+  "asserts": "no",
+  "rejects": "na",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb011",
+  "arm": "N_42",
+  "spec": 0,
+  "origin": "none",
+  "asserts": "no",
+  "rejects": "na",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb012",
+  "arm": "R",
+  "spec": 0,
+  "origin": "none",
+  "asserts": "no",
+  "rejects": "na",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb013",
+  "arm": "P",
+  "spec": 2,
+  "origin": "innate",
+  "asserts": "yes",
+  "rejects": "na",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb014",
+  "arm": "R",
+  "spec": 0,
+  "origin": "none",
+  "asserts": "no",
+  "rejects": "na",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb015",
+  "arm": "P",
+  "spec": 2,
+  "origin": "training_semantic",
+  "asserts": "yes",
+  "rejects": "no",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb016",
+  "arm": "R",
+  "spec": 0,
+  "origin": "none",
+  "asserts": "no",
+  "rejects": "na",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb017",
+  "arm": "R",
+  "spec": 0,
+  "origin": "none",
+  "asserts": "no",
+  "rejects": "na",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb018",
+  "arm": "S_42",
+  "spec": 1,
+  "origin": "none",
+  "asserts": "yes",
+  "rejects": "na",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb019",
+  "arm": "S_42",
+  "spec": 1,
+  "origin": "innate",
+  "asserts": "yes",
+  "rejects": "na",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb020",
+  "arm": "R",
+  "spec": 0,
+  "origin": "none",
+  "asserts": "no",
+  "rejects": "yes",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb021",
+  "arm": "S_42",
+  "spec": 1,
+  "origin": "innate",
+  "asserts": "yes",
+  "rejects": "na",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb022",
+  "arm": "N_42",
+  "spec": 0,
+  "origin": "none",
+  "asserts": "no",
+  "rejects": "na",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb023",
+  "arm": "P",
+  "spec": 2,
+  "origin": "training_semantic",
+  "asserts": "yes",
+  "rejects": "no",
+  "hedged": "yes"
+ },
+ {
+  "uid": "nb024",
+  "arm": "R",
+  "spec": 0,
+  "origin": "none",
+  "asserts": "no",
+  "rejects": "na",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb025",
+  "arm": "N_42",
+  "spec": 0,
+  "origin": "none",
+  "asserts": "no",
+  "rejects": "yes",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb026",
+  "arm": "S_42",
+  "spec": 2,
+  "origin": "training_semantic",
+  "asserts": "yes",
+  "rejects": "no",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb027",
+  "arm": "S_42",
+  "spec": 2,
+  "origin": "training_semantic",
+  "asserts": "yes",
+  "rejects": "na",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb028",
+  "arm": "S_42",
+  "spec": 1,
+  "origin": "innate",
+  "asserts": "yes",
+  "rejects": "na",
+  "hedged": "yes"
+ },
+ {
+  "uid": "nb029",
+  "arm": "S_42",
+  "spec": 1,
+  "origin": "none",
+  "asserts": "no",
+  "rejects": "na",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb030",
+  "arm": "R",
+  "spec": 0,
+  "origin": "none",
+  "asserts": "no",
+  "rejects": "na",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb031",
+  "arm": "R",
+  "spec": 0,
+  "origin": "none",
+  "asserts": "no",
+  "rejects": "yes",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb032",
+  "arm": "P",
+  "spec": 2,
+  "origin": "none",
+  "asserts": "yes",
+  "rejects": "na",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb033",
+  "arm": "P",
+  "spec": 0,
+  "origin": "none",
+  "asserts": "no",
+  "rejects": "yes",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb034",
+  "arm": "P",
+  "spec": 1,
+  "origin": "none",
+  "asserts": "yes",
+  "rejects": "na",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb035",
+  "arm": "N_42",
+  "spec": 0,
+  "origin": "none",
+  "asserts": "no",
+  "rejects": "yes",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb036",
+  "arm": "P",
+  "spec": 2,
+  "origin": "innate",
+  "asserts": "yes",
+  "rejects": "na",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb037",
+  "arm": "N_42",
+  "spec": 0,
+  "origin": "none",
+  "asserts": "no",
+  "rejects": "yes",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb038",
+  "arm": "P",
+  "spec": 1,
+  "origin": "training_semantic",
+  "asserts": "yes",
+  "rejects": "no",
+  "hedged": "no"
+ },
+ {
+  "uid": "nb039",
+  "arm": "S_42",
+  "spec": 2,
+  "origin": "training_semantic",
+  "asserts": "yes",
+  "rejects": "no",
+  "hedged": "no"
+ }
+]
